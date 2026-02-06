@@ -122,7 +122,7 @@ Naive (1MB):   9.73 TPS 🔴 (48x slower!)
 
 ---
 
-## 🎨 Using For Your Qual Exam
+
 
 ### **Opening Strategy:**
 1. Start with **Lifecycle Flow** (slow mode)
@@ -205,7 +205,7 @@ AssetExists(assetID)
 
 ## 🎓 Comparison with IEEE Paper
 
-| Aspect | IEEE (Ethereum) | Your Project (Hyperledger) |
+| Aspect | IEEE (Ethereum) | Project (Hyperledger) |
 |--------|----------------|---------------------------|
 | Blockchain | Ethereum | Hyperledger Fabric |
 | Consensus | GHOST | Raft/PBFT |
@@ -353,4 +353,4 @@ GitHub: https://github.com/raddadalmaayn/am-provenance
 
 **Built with ❤️ for AM Provenance Research**
 
-Good luck with your qual exam! 🎓🚀
+
