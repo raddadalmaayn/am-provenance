@@ -11,6 +11,14 @@ the audio file from NoteBookLM to explain the project
 https://notebooklm.google.com/notebook/cf67fb48-03c9-4ed7-a241-1c2ce2132fb0/audio
 
 
+## Paper
+
+This repository contains the implementation for:
+
+> R. Almaayn, H. B. Tsegaye, A. Karukutla, P. M. Tshakwanda, Y. M. Worku, H. Kumar, and M. Devetsikiotis, "Lightweight Blockchain Data Model for Provenance Tracking in Additive-Manufacturing Supply Chains: A Quantitative Performance Analysis," in *2026 IEEE 23rd Consumer Communications & Networking Conference (CCNC)*, Las Vegas, NV, USA, 2026, pp. 1–6. doi: [10.1109/CCNC65079.2026.11366477](https://doi.org/10.1109/CCNC65079.2026.11366477)
+
+An extended version, which combines this provenance model with the [am-reputation](https://github.com/raddadalmaayn/am-reputation) system, appears in *Electronics* 15(21), 5086 (2026), doi: [10.3390/electronics15215086](https://doi.org/10.3390/electronics15215086). Its code is in [am-unified](https://github.com/raddadalmaayn/am-unified).
+
 ## 1. Prerequisites
 
 Before you begin, ensure you have the following installed on your **Ubuntu** system:
@@ -2049,3 +2057,7 @@ Throughput: 9.73 TPS
 and the table shows the results 
 
 <img width="1550" height="391" alt="image" src="https://github.com/user-attachments/assets/0dc7f26e-7df0-47fa-8e95-ac35534ed087" />
+
+## Citation and License
+
+If you use this code, please cite the paper above. GitHub's "Cite this repository" button (from `CITATION.cff`) gives the reference in APA and BibTeX. The code is released under the MIT License; see [`LICENSE`](LICENSE).

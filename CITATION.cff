@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "am-provenance: lightweight blockchain provenance data model for additive manufacturing supply chains"
+authors:
+  - family-names: Almaayn
+    given-names: Raddad
+license: MIT
+repository-code: "https://github.com/raddadalmaayn/am-provenance"
+preferred-citation:
+  type: conference-paper
+  title: "Lightweight Blockchain Data Model for Provenance Tracking in Additive-Manufacturing Supply Chains: A Quantitative Performance Analysis"
+  authors:
+    - family-names: Almaayn
+      given-names: Raddad
+    - family-names: Tsegaye
+      given-names: Henok B.
+    - family-names: Karukutla
+      given-names: Ashok
+    - family-names: Tshakwanda
+      given-names: Petro M.
+    - family-names: Worku
+      given-names: Yonatan M.
+    - family-names: Kumar
+      given-names: Harsh
+    - family-names: Devetsikiotis
+      given-names: Michael
+  collection-title: "2026 IEEE 23rd Consumer Communications & Networking Conference (CCNC)"
+  publisher:
+    name: IEEE
+  start: 1
+  end: 6
+  year: 2026
+  doi: "10.1109/CCNC65079.2026.11366477"
